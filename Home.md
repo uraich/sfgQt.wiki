@@ -11,3 +11,4 @@ After starting the program you must "Open Device" before interacting with the mo
 * 115200 bps
 If the search is successful, you can open the device on the baud rate found.
 This is how the main window looks like once the connection to the fingerprint reader is established
+![sfgQt main window](images/mainWindow.png)
