@@ -9,3 +9,4 @@ When enrolling finger prints the following sequence of actions takes place
 This template file is later used to find a match of a new fingerprint taken with the fingerprints stored in the template database.
 When you press the _Enroll_ button a dialog box will come up:
 
+[Enroll Dialog Box](images/enrollDialog.png)
