@@ -1,4 +1,4 @@
-# Enrolling finger prints
+## Enrolling finger prints
 When enrolling finger prints the following sequence of actions takes place
 * A first finger print is taken
 * The finger print is compressed and stored in one of the two _character file_ buffers
