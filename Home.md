@@ -11,14 +11,14 @@ After starting the program you must "Open Device" before interacting with the mo
 * 57600 bps
 * 115200 bps
 
-The ZFM-20 module supports baudrates of i*9600 where i = 1 .. 12 but sfgQt only allows the standard baudrates in the table above.
+The ZFM-20 module supports baudrates of i*9600 where i = 1 .. 12 but _sfgQt_ only allows the standard baud rates in the table above.
 If the search is successful, you can open the device on the baud rate found. If not, you can try to disconnect and re-connect the USB to serial converter and try again.
-This is how the main window looks like once the connection to the fingerprint reader is established
+This is how the main window looks like once the connection to the fingerprint reader is established.
 
 ![sfgQt main window](images/mainWindow.png)
 
 How does the search work? The serial port is opened on 9600 baud. Then the _handshake_ command is issued. If the module answers with the _success_ confirmation code, then communication is established and the baud rate therefore correct. If not, the serial line is closed and re-opened on the next baud rate and the procedure is repeated.
-The _Open Device_ button will open the serial port, check with the _handshake_ command that communication with the ZFM-20 is ok and read the system configuration using the _ReadSysPara_ command. The result is displayed in the _Hardware Information_ box.
+The _Open Device_ button will open the serial port, check with the _handshake_ command that communication with the ZFM-20 is ok and read the system configuration using the _ReadSysPara_ command. The result is displayed in the _Hardware Information_ box. If the baud rate is wrong it will try the default baud rate of 57600 bps.
 
 ![sfgQt hardware information](images/hardwareInfo.png)
 
