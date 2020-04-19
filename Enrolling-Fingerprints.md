@@ -10,3 +10,5 @@ This template file is later used to find a match of a new fingerprint taken with
 When you press the _Enroll_ button a dialog box will come up:
 
 ![Enroll Dialog Box](images/enrollDialog.png)
+
+In the text box you enter a description of the finger print (max 32 chars) and in the number box you specify at which position in the template database the template will be stored.
