@@ -17,3 +17,7 @@ With a successful enrolment you will see the finger print description come up in
 ![Fingerprint database](images/templateDB-1.png)
 
 ## Matching and searching finger prints
+Next to the list of registered fingerprints you have a series of buttons used to compare new finger prints to those already known. 
+To operate the _Match_ button you must first select one of the registered fingerprint by clicking on it followed by the selection of the _Match_ button itself. _sfgQt_ will then ask you to put a finger on the reader. This newly taken finger print is then compared to the stored one. If they correspond, a message _Fingerprints match" will be shown in the status messages and a score for the confidence level is displayed in the _Confidence Level_ text box. 
+The _Search_ and the _Quick Search_ buttons work in a similar fashion. Here the whole template database is searched for a corresponding finger print and the template position and name text are displayed if found.
+While the _Quick Search_ button uses the _Search_ command built into the firmware of the ZFM-20, the _Search_ button tries to _match_ each finger print in the database one by one with the help of the ZFM-20 _match_ command. 
