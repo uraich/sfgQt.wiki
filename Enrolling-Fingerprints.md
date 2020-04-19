@@ -12,3 +12,4 @@ When you press the _Enroll_ button a dialog box will come up:
 ![Enroll Dialog Box](images/enrollDialog.png)
 
 In the text box you enter a description of the finger print (max 32 chars) and in the number box you specify at which position in the template database the template will be stored.
+With a successful enrolment you will see the finger print description come up in the list of templates.
