@@ -20,6 +20,7 @@ The _Open Device_ button will open the serial port, check with the _handshake_ c
 
 ![sfgQt hardware information](images/hardwareInfo.png)
 
+With the _Baudrate Package, Size and Security Level_ Combo boxes you can change these settings. The new settings will be stored in the ZFM-20 flash. If you change the baud rate then this setting will be first changed in the device and then the serial connection closed and re-opened with the new baud rate. Since the settings will be saved when exiting the program _sfgQt_ will try to open the serial connection with the new baud rate when starting the program again (see below).
 ## Quitting the program
 The program can be quitted either through the _exit_ button located under the status messages or the quit button in the _file_ menu. In this case information about the baud rate and about fingerprints that have been stored in the module's template database will be written to the settings file ($HOME/.config/UCC/sfgQt.conf). 
 ## Starting the program normally
