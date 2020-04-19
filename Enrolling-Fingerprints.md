@@ -6,3 +6,4 @@ When enrolling finger prints the following sequence of actions takes place
 * The second fingerprint is compressed and stored in the second _character file_ buffer
 * The two compressed images in the character file buffers are compared
 * If the fingerprints match a _template file_ is created from the combined character files and stored in the template database.
+This template file is later used to find a match of a new fingerprint taken with the fingerprints stored in the template database.
