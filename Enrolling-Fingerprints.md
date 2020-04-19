@@ -1,0 +1,8 @@
+# Enrolling finger prints
+When enrolling finger prints the following sequence of actions takes place
+* A first finger print is taken
+* The finger print is compressed and stored in one of the two _character file_ buffers
+* A second finger print is taken
+* The second fingerprint is compressed and stored in the second _character file_ buffer
+* The two compressed images in the character file buffers are compared
+* If the fingerprints match a _template file_ is created from the combined character files and stored in the template database.
