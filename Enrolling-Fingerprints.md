@@ -15,3 +15,5 @@ In the text box you enter a description of the finger print (max 32 chars) and i
 With a successful enrolment you will see the finger print description come up in the list of templates.
 
 ![Fingerprint database](images/templateDB-1.png)
+
+## Matching and searching finger prints
