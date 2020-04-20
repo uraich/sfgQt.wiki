@@ -32,3 +32,7 @@ The _Template Database_ box provides buttons to manage the template database. Th
 * Delete: Delete a single entry in the template database. A dialog box will come up in which you can select the slot number
 * Upload template: Upload a template to the host computer and store it in a (ASCII) file. The following file selection dialog allows you to choose a target file:
 ![File selection](images/fileSelection.png)
+* Download template: This will open a template file and download it the specified slot in the template database
+* Upload DB: Uploads the entire template database. Of course only those slots which contain a valid template are uploaded.
+* Download DB: Opens a template database file and downloads it to the fingerprint reader
+* Verify Template: Verify if a slot in the database holds a valid template 
