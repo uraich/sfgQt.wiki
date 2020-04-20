@@ -3,7 +3,7 @@ The ZFM-20 firmware provides a few miscellaneous functions like a random number 
 
 ![Random number generator](images/random.png)
 
-or a _notepad_ in where you can save information in flash. The notepad memory provides 16 slots a 32 characters.
+or a _notepad_ in where you can save information in flash. The notepad memory provides 16 pages a 32 characters.
 The 
 * Read Notepad
 * Write Notepad
