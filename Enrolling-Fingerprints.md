@@ -15,6 +15,7 @@ In the text box you enter a description of the finger print (max 32 chars) and i
 With a successful enrolment you will see the finger print description come up in the list of templates.
 
 The _Continuous Enrol_ button works the same way only enrolment does not stop when the finger is not seen on the reader in time but it will restart the reading procedure. Once a finger has been enrolled the enrolment dialog box will come up again for the next finger.
+In case the _Preview_ checkbox is selected each fingerprint image will be downloaded and displayed.
 
 ![Fingerprint database](images/templateDB-1.png)
 
@@ -23,4 +24,10 @@ Next to the list of registered fingerprints you have a series of buttons used to
 To operate the _Match_ button you must first select one of the registered fingerprint by clicking on it followed by the selection of the _Match_ button itself. _sfgQt_ will then ask you to put a finger on the reader. This newly taken finger print is then compared to the stored one. If they correspond, a message _Fingerprints match" will be shown in the status messages and a score for the confidence level is displayed in the _Confidence Level_ text box.
 
 The _Search_ and the _Quick Search_ buttons work in a similar fashion. Here the whole template database is searched for a corresponding finger print and the template position and name text are displayed if found.
-While the _Quick Search_ button uses the _Search_ command built into the firmware of the ZFM-20, the _Search_ button tries to _match_ each finger print in the database one by one with the help of the ZFM-20 _match_ command. 
+While the _Quick Search_ button uses the _Search_ command built into the firmware of the ZFM-20, the _Search_ button tries to _match_ each finger print in the database one by one with the help of the ZFM-20 _match_ command.
+
+## The Template Database buttons
+The _Template Database_ box provides buttons to manage the template database. These are the actions:
+* Empty: Deletes all templates in the database. This allows you to start enrolment from scratch
+* Delete: Delete a single entry in the template database. A dialog box will come up in which you can select the slot number
+* Upload template: Upload a template to the host computer and store it in a (ASCII) file. The following file selection dialog allows you to choose a target file:
