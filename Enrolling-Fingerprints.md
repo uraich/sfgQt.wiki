@@ -31,3 +31,4 @@ The _Template Database_ box provides buttons to manage the template database. Th
 * Empty: Deletes all templates in the database. This allows you to start enrolment from scratch
 * Delete: Delete a single entry in the template database. A dialog box will come up in which you can select the slot number
 * Upload template: Upload a template to the host computer and store it in a (ASCII) file. The following file selection dialog allows you to choose a target file:
+![File selection](images/fileSelection.png)
