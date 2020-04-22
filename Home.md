@@ -29,7 +29,13 @@ The program can be quitted either through the _exit_ button located under the st
 ## Starting the program normally
 When sfgQt will be opened next time the settings file will be read and the application state restored. If the information in the settings file is not consistent with the state of the template database a warning message will pop up. It may be a good idea to make a backup copy of the settings file once everything works as expected as the settings file might get corrupted if the program crashes.
 ## Capturing a fingerprint
-The capture button allows to capture a fingerprint. The fingerprint image can be uploaded to the host computer and displayed (the _Upload Image_ button will become active as soon as a fingerprint has been captured). Once it is uploaded it will be shown instead of the SFG logo. Then you can create a bitmap file from it and save it using the _Save Image_ button. When saving to the bitmap file a file selection dialog will come up. 
+The capture button allows to capture a fingerprint. The fingerprint image can be uploaded to the host computer and displayed (the _Upload Image_ button will become active as soon as a fingerprint has been captured). Once it is uploaded it will be shown instead of the SFG logo. 
+
+![sfgQt Capture](images/capture.png)
+
+When capturing the fingerprint you must put a finger onto the reader. The progress bar will be activated and it will be stopped only when the finger has been seen on the reader and the image taken or when _Cancel Operation_ button. When the progress bar come to the end, capturing will be stopped with a timeout error. The _Continuous Capture_ button works the same way only that the procedure restarts automatically when no finger has been seen.
+
+You can create a bitmap file from the fingerprint image and save it using the _Save Image_ button. When saving to the bitmap file a file selection dialog will come up. 
 
 ![Image Folder Textbox](images/fileSelect.png)
 
@@ -37,6 +43,6 @@ The default folder to which the bitmap file will be saved will be pre-defined wi
 
 ![Image Folder Textbox](images/imageDir.png)
 
-This file can be viewed an image viewer like _eog_. When capturing the fingerprint you must put a finger onto the reader. The progress bar will be activated and it will be stopped only when the finger has been seen on the reader and the image taken or when _Cancel Operation_ button. When the progress bar come to the end, capturing will be stopped with a timeout error. The _Continuous Capture_ button works the same way only that the procedure restarts automatically when no finger has been seen.
+This file can be viewed an image viewer like _eog_. 
 
-![sfgQt Capture](images/capture.png)
+![Image Folder Textbox](images/image.bmp.png)
