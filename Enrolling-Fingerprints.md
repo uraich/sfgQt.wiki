@@ -15,7 +15,7 @@ In the text box you enter a description of the finger print (max 32 chars) and i
 With a successful enrolment you will see the finger print description come up in the list of templates.
 
 The _Continuous Enrol_ button works the same way only enrolment does not stop when the finger is not seen on the reader in time but it will restart the reading procedure. Once a finger has been enrolled the enrolment dialog box will come up again for the next finger.
-In case the _Preview_ checkbox is selected each fingerprint image will be downloaded and displayed.
+In case the _Preview_ checkbox is selected each fingerprint image will be uploaded and displayed.
 
 ![Fingerprint database](images/templateDB-1.png)
 
