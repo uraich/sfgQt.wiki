@@ -36,3 +36,5 @@ The _Template Database_ box provides buttons to manage the template database. Th
 * Upload DB: Uploads the entire template database. Of course only those slots which contain a valid template are uploaded.
 * Download DB: Opens a template database file and downloads it to the fingerprint reader
 * Verify Template: Verify if a slot in the database holds a valid template 
+
+Similar to the templates any of the two character files can be up-or-downloaded. Templates and character files are stored in the templates folder, which can be modified and which is displayed in a similar fashion as the image folder. 
