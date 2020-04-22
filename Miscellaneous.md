@@ -26,12 +26,12 @@ For saving image files we have 3 options:
 
 Source image file:
 
-![Image Source](images/)imageSrc.png
+![Image Source](images/imageSrc.png)
 
 Binary Image file as seen with_ ghex_:
 
-![Image Binary](images/)imageBin.png
+![Image Binary](images/imageBin.png)
 
 Thin image file:
 
-![Thin Image](images/)imageThin.png
+![Thin Image](images/imageThin.png)
